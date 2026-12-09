@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Poysha · Money tracker for Bangladesh · Free Android app</title>
-<meta name="description" content="A free Android money tracker built for Bangladesh. Log a cost in two taps, let rent post itself every month, and see a budget that tells you what you can spend a day. No account, no ads, your data stays on your phone.">
+<meta name="description" content="A free Android money tracker built for Bangladesh. Log what you spend on one short screen, let rent post itself every month, and see a budget that tells you what you can spend a day. No account, no ads, nothing to pay.">
 <meta name="theme-color" content="#081a1f">
 <link rel="canonical" href="https://mikdad00000.github.io/poysha-app/">
 
@@ -12,7 +12,7 @@
 <meta property="og:site_name" content="Poysha">
 <meta property="og:url" content="https://mikdad00000.github.io/poysha-app/">
 <meta property="og:title" content="Poysha · Money tracker for Bangladesh">
-<meta property="og:description" content="Taka in, taka out. Poysha keeps the count. A free Android app, no account, your data stays on the phone.">
+<meta property="og:description" content="Taka in, taka out. Poysha keeps the count. A free Android app for tracking money, with no account to make.">
 <meta property="og:image" content="https://mikdad00000.github.io/poysha-app/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -54,7 +54,7 @@
     <div class="hero-copy">
       <p class="eyebrow reveal">Android · version 1.6.1 · free</p>
       <h1 id="hero-title" class="reveal">Taka in, taka out. <em>Poysha keeps the count.</em></h1>
-      <p class="lead reveal">A money tracker built for how money actually moves here: cash in one pocket, bKash in another, rent on the eighth. Log a cost in two taps. Let the repeating ones post themselves.</p>
+      <p class="lead reveal">A money tracker built for how money actually moves here: cash in one pocket, bKash in another, rent on the eighth. Log what you spend on one short screen. Let the repeating ones post themselves.</p>
 
       <div class="cta reveal">
         <a class="btn-download" href="https://github.com/Mikdad00000/poysha-app/releases/latest/download/poysha-arm64.apk" data-dl="arm64">
@@ -149,7 +149,7 @@
       </article>
       <article class="feat reveal">
         <h3>A budget that counts in days</h3>
-        <p>Not just <span class="bn">৳7,550</span> left. <span class="bn">৳343</span> a day for the 22 days still to come, so you know this afternoon whether you are ahead or behind.</p>
+        <p>It reads <span class="bn">৳7,550</span> left, then does the division for you: <span class="bn">৳343</span> a day for the 22 days still to come. You know by this afternoon whether you are ahead or behind.</p>
       </article>
       <article class="feat reveal">
         <h3>Where the month went</h3>
@@ -165,7 +165,7 @@
       </article>
       <article class="feat reveal">
         <h3>Shut to anyone else</h3>
-        <p>Lock it with a PIN or your fingerprint. The ledger lives in a single file on your phone and is never uploaded anywhere you did not ask for.</p>
+        <p>Lock it behind your fingerprint or your phone's own PIN. The ledger lives in a single file on the phone, and Poysha has no server of its own to send it to.</p>
       </article>
     </div>
   </section>
@@ -177,7 +177,7 @@
       <li class="reveal"><b>Download the APK</b> on the phone you want it on. <a class="inline-dl" href="https://github.com/Mikdad00000/poysha-app/releases/latest/download/poysha-arm64.apk">Get it here</a> if you skipped the button.</li>
       <li class="reveal"><b>Open the downloaded file</b> from the notification or from Files, in the Downloads folder.</li>
       <li class="reveal"><b>Allow your browser to install apps</b> when Android asks. The switch is per app, and you can turn it back off afterwards.</li>
-      <li class="reveal"><b>Open Poysha</b>, pick taka, and add a wallet with what you are holding today. There is nothing to sign up for.</li>
+      <li class="reveal"><b>Open Poysha.</b> A Cash wallet in taka is already waiting at zero, so set it to what you are holding today and log the next thing you buy. There is nothing to sign up for.</li>
     </ol>
     <p class="aside reveal">Updating later works the same way: download the newer file and install over the top. Your transactions stay where they are.</p>
   </section>
@@ -211,15 +211,15 @@
       <details class="reveal"><summary>It said “App not installed”. Now what?</summary>
         <p>Almost always the wrong file for the phone. Download <a href="https://github.com/Mikdad00000/poysha-app/releases/latest/download/poysha-arm32.apk">poysha-arm32.apk</a> and try that one. If an older copy of Poysha is already on the phone, uninstalling it first also clears this, though you lose what was in it, so export or back up before you do.</p></details>
       <details class="reveal"><summary>Does my spending leave the phone?</summary>
-        <p>Not on its own. Transactions sit in one database file on your phone and nothing is sent anywhere by default. Two things change that, and only if you switch them on: the assistant sends the sentence you typed or spoke to Google Gemini under your own key, and Google Drive backup uploads a copy of the database to your Drive.</p></details>
+        <p>Poysha has no server, so it sends nothing to us, ever. Three things can still move data off the phone. The assistant sends the sentence you typed or spoke to Google Gemini under your own key, and only when you use it. Drive backup uploads a copy of the database, and only after you sign in. And Android's own device backup is left switched on, as it is for most apps, so your phone may fold Poysha's data into the backup it already makes to your Google account. Turn that off in Android Settings under Backup if you would rather it did not.</p></details>
       <details class="reveal"><summary>Why do the AI bits ask for a key?</summary>
-        <p>So that nobody is paying for your usage but you, and so there is no server in the middle holding your data. Make a free key at Google AI Studio, paste it into Settings, and the assistant, the insights and the voice entry start working. Leave it blank and everything else still works.</p></details>
+        <p>So that nobody is paying for your usage but you, and so there is no server in the middle holding your messages. Make a free key at Google AI Studio, paste it into Settings, and the assistant, the daily insight and the microphone turn on. Leave it blank and every other part of the app still works.</p></details>
       <details class="reveal"><summary>Can I back up to Google Drive?</summary>
-        <p>The button is in the app, but the Google sign-in behind it is still in testing and only accepts accounts the developer has added by hand. Until that changes it will not sign you in. Keep your own copy of the database from Settings instead.</p></details>
+        <p>Only if your Google account is on the app's tester list. The list has room for 100 and 1 of those is taken, so ask whoever passed you the app to add yours. Until then the sign-in will refuse you. You can still keep your own copy: Money Tools has a CSV export of every transaction.</p></details>
       <details class="reveal"><summary>Is it on the Play Store?</summary>
         <p>No. It is given away as an APK from this page. That also means Android will not update it for you: come back here now and then, or watch <a href="https://github.com/Mikdad00000/poysha-app/releases">the releases page</a>.</p></details>
       <details class="reveal"><summary>Does it work in English and Bangla?</summary>
-        <p>The app reads in English. Typing to the assistant works in either, and in the mix most people actually write. Amounts show in taka by default and the currency can be changed in Settings.</p></details>
+        <p>The screens are in English. The assistant understands Bangla day words when you write a date, so <em>গতকাল</em> files the entry under yesterday, exactly as <em>yesterday</em> does. How well it reads a whole Bangla sentence comes down to Google's model rather than to Poysha, and I have not measured it. Amounts are in taka unless you change the currency in Settings.</p></details>
     </div>
   </section>
 
